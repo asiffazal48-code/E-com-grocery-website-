@@ -40,7 +40,12 @@ const config: Config = {
           red: "#ef4444",
           green: "#22c55e",
           yellow: "#eab308",
-        }
+        },
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],
